@@ -109,6 +109,7 @@ A estrutura enquanto da linguagem R-Educ representa um comando de repetição co
 enquanto (condicao) farei {
     comandos
 }
+```
 
 **Farei**
 
@@ -140,6 +141,7 @@ teste ( variavel ) {
     caso valor2: comandos2
     outros: comandos3
 }
+```
 
 **Para**
 
