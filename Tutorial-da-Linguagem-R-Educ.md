@@ -13,21 +13,6 @@ inicio
 fim
 ```
 
-### Tarefas
-
-Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados qeu também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas devem ser declaradas antes do início do programa. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
-
-```
-tarefa funcao{
-    comandos
-}
-```
-
-Ao declarar uma tarefa a sequência de comandos contida nela não será executada. Para que a execução de seus comandos seja realizada é necessário que o seu nome seja chamado. Para que a sequência de comandos inserida na tarefa função seja executada, por exemplo, é necessário que seja digitado o seguinte comando:
-
-`funcao`
-
-
 ### Tipos de dados
 
 A linguagem R-Educ opera sobre três tipos de dados: **texto**, **numero** e **booleano**.
