@@ -138,6 +138,20 @@ para variavel de valor1 ate valor2 passo x farei {
 }
 ```
 
+### Tarefas
+
+Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados qeu também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas devem ser declaradas antes do início do programa. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
+
+```
+tarefa funcao{
+    comandos
+}
+```
+
+Ao declarar uma tarefa a sequência de comandos contida nela não será executada. Para que a execução de seus comandos seja realizada é necessário que o seu nome seja chamado. Para que a sequência de comandos inserida na tarefa função seja executada, por exemplo, é necessário que seja digitado o seguinte comando:
+
+`funcao()`
+
 ### Funções
 
 A linguagem R-Educ é uma linguagem dinâmica. Dessa forma inúmeras funções podem ser cadastradas, estas podem requisitar ou não parâmetros, possuir ou não retornos. O cadastro de funções permite que operações específicas do dispositivo robótico em uso seja efetuada e outras estruturas presentes em outras linguagens de programação sejam realizadas. As funções cadastradas e suas formas de operação podem ser visualizadas diretamente no ambiente de programação.
