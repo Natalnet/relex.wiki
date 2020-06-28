@@ -6,7 +6,7 @@ Neste tutorial apresentaremos as principais estruturas desta linguagem.
 
 ### Inicialização
 
-Todo programa na linguagem R-Educ deve conter as palavras reservadas **inicio** e **fim** que indicam que sequência de comandos deve ser executada ao executar o programa. Os programas na linguagem R-Educ devem conter a seguinte estrutura:
+Todo programa na linguagem R-Educ deve conter as palavras reservadas **inicio** e **fim** que indicam que sequência de comandos deve ser executada ao iniciar o programa. Os programas na linguagem R-Educ devem conter obrigatoriamente a seguinte estrutura:
 
 ```
 inicio
@@ -16,20 +16,21 @@ fim
 
 ### Tipos de dados
 
-A linguagem R-Educ opera sobre três tipos de dados: **texto**, **numero** e **booleano**.
+A linguagem R-Educ opera sobre três tipos de dados: **texto**, **numero** e **booleano**. As variáveis de cada um destes tipos devem ser definidas antes do início do programa. Elas podem ter seus valores alterados dentro das tarefas ou no bloco de comandos após o início e antes do fim. 
 
 **Texto**
 
-O tipo de dado **texto** manipula variáveis do tipo string, que são sequências de símbolos e caracteres separados ou não por espaços e delimitados por aspas. Abaixo temos um exemplo da criação de uma variável do tipo texto com nome variavel e conteúdo "valor".
+O tipo de dado **texto** manipula variáveis do tipo String, que são sequências de símbolos e caracteres separados ou não por espaços e delimitados por aspas. Abaixo temos um exemplo da criação de uma variável do tipo texto com nome variavel e conteúdo "valor".
 
-`texto variavel = valor`
+`texto variavel = "valor"`
 
 Para alterar o conteúdo da variável texto para "novo valor" o seguinte comando deverá ser efetuado:
 
 `variavel = "novo valor"`
 
 
-**Numero**
+
+**Número**
 
 O tipo de dado **numero** manipula variáveis do tipo float, números que podem assumir valores inteiros ou em ponto flutuante. Abaixo temos um exemplo da criação de uma variável do tipo numero com nome variavel e conteúdo 3.
 
@@ -77,7 +78,7 @@ A linguagem R-Educ possui as seguintes estruturas controladoras de fluxo: **se**
 
 **Se**
 
-A estrutura se da linguagem R-Educ representa o comando de seleção se-então e se-senão-então presente em todas as linguagens de programação. Esta estrutura ao ser utilizada permite selecionar quais os comandos que serão executados dependendo de uma determinada condição.
+A estrutura se da linguagem R-Educ representa o comando de seleção se-então e se-senão-então presente em todas as linguagens de programação. Esta estrutura ao ser utilizada permite selecionar quais os comandos que serão executados caso uma determinada condição seja satisfeita.
 
 ```
 se (condicao) entao{
@@ -89,7 +90,7 @@ se (condicao) entao{
 
 **Enquanto**
 
-A estrutura enquanto da linguagem R-Educ representa um comando de repetição condicional. A ideia básica é fazer com que a execução de uma série de comandos seja repetida enquanto uma determinada condição for verdadeira; quando a condição não for mais satisfeita a repetição é finalizada.
+A estrutura enquanto da linguagem R-Educ representa um comando de repetição condicional. A ideia básica é fazer com que a execução de uma série de comandos seja repetida enquanto uma determinada condição for satisfeita. Quando a condição não for mais satisfeita a repetição é finalizada.
 
 ```
 enquanto (condicao) farei {
@@ -99,7 +100,7 @@ enquanto (condicao) farei {
 
 **Farei**
 
-A estrutura farei da linguagem R-Educ representa um comando de repetição condicional assim como o enquanto apresentado anteriormente. A única diferença entre esta estrutura e a anterior é que nesta primeiro sequência de comandos é realizada e depois a condição é avaliada, caso a condição seja satisfeita os comandos são novamente executados.
+A estrutura farei da linguagem R-Educ representa um comando de repetição condicional assim como o enquanto apresentado anteriormente. A única diferença entre esta estrutura e a anterior é que nesta primeiro sequência de comandos é realizada e, em seguida, a condição é avaliada, caso a condição seja satisfeita os comandos são novamente executados.
 
 ```
 farei {
@@ -116,8 +117,6 @@ repita 5 vezes {
     comandos
 }
 ```
-
-OBS: Não é possível encadear a estrutura repita na linguagem R-Educ.
 
 **Teste**
 
