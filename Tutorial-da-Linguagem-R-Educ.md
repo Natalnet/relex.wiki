@@ -140,7 +140,7 @@ para variavel de valor1 ate valor2 passo x farei {
 
 ### Tarefas
 
-Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados qeu também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas devem ser declaradas antes do início do programa. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
+Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados que também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas devem ser declaradas antes do início do programa. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
 
 ```
 tarefa funcao{
