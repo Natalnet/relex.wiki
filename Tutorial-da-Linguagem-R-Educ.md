@@ -108,13 +108,15 @@ farei {
 
 **Repita**
 
-A estrutura repita da linguagem R-Educ representa um comando de repetição contada. A utilização desta estrutura faz com que um conjunto de comandos seja executado determinado número de vezes. Abaixo apresentamos como deve ser utilizada esta estrutura para que um conjunto de comando seja executado 5 vezes.
+A estrutura repita da linguagem R-Educ representa um comando de repetição contada. A utilização desta estrutura faz com que um conjunto de comandos seja executado determinado número de vezes. Abaixo apresentamos como deve ser utilizada esta estrutura para que um conjunto de comando seja executado 5 vezes. 
 
 ```
 repita 5 vezes {
     comandos
 }
 ```
+
+OBS: Não é possível encadear a estrutura repita na linguagem R-Educ.
 
 **Teste**
 
@@ -137,6 +139,8 @@ para variavel de valor1 ate valor2 passo x farei {
     comandos
 }
 ```
+
+Para utilizar essa estrutura é necessário definir a variável utilizada previamente.
 
 ### Tarefas
 
