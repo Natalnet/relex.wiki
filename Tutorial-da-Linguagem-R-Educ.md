@@ -16,7 +16,7 @@ fim
 
 ### Tipos de dados
 
-A linguagem R-Educ opera sobre três tipos de dados: **texto**, **numero** e **booleano**. As variáveis de cada um destes tipos devem ser definidas antes do início do programa. Elas podem ter seus valores alterados dentro das tarefas ou no bloco de comandos após o início e antes do fim. 
+A linguagem R-Educ opera sobre três tipos de dados: **texto**, **numero** e **booleano**. As variáveis de cada um destes tipos devem ser **definidas antes do início do programa**. Elas podem ter seus **valores alterados dentro das tarefas ou no bloco de comandos após o início e antes do fim**. 
 
 **Texto**
 
@@ -32,7 +32,7 @@ Para alterar o conteúdo da variável texto para "novo valor" o seguinte comando
 
 **Número**
 
-O tipo de dado **numero** manipula variáveis do tipo float, números que podem assumir valores inteiros ou em ponto flutuante. Abaixo temos um exemplo da criação de uma variável do tipo numero com nome variavel e conteúdo 3.
+O tipo de dado **numero** manipula variáveis do tipo double, números que podem assumir valores inteiros ou em ponto flutuante. Abaixo temos um exemplo da criação de uma variável do tipo numero com nome variavel e conteúdo 3.
 
 `numero variavel = 3`
 
@@ -144,7 +144,7 @@ Para utilizar essa estrutura é necessário definir a variável utilizada previa
 
 ### Tarefas
 
-Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados que também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas devem ser declaradas antes do início do programa. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
+Um programa escrito em R-Educ pode conter tarefas, conjunto de comandos nomeados que também são chamados de funções, procedimentos ou sub-rotinas. Para que esta estrutura seja utilizada elas **devem ser definidas antes do início do programa**. A declaração de uma tarefa com nome "funcao" por exemplo, é feita como segue:
 
 ```
 tarefa funcao{
@@ -152,10 +152,10 @@ tarefa funcao{
 }
 ```
 
-Ao declarar uma tarefa a sequência de comandos contida nela não será executada. Para que a execução de seus comandos seja realizada é necessário que o seu nome seja chamado. Para que a sequência de comandos inserida na tarefa função seja executada, por exemplo, é necessário que seja digitado o seguinte comando:
+Ao declarar uma tarefa a sequência de comandos contida nela não será executada. Para que a execução de seus comandos seja realizada é necessário que o seu nome seja chamado. Para que a sequência de comandos inserida na tarefa seja executada, por exemplo, é necessário que seja digitado o seguinte comando:
 
 `funcao()`
 
-### Funções
+### Funções Específicas
 
 A linguagem R-Educ é uma linguagem dinâmica. Dessa forma inúmeras funções podem ser cadastradas, estas podem requisitar ou não parâmetros, possuir ou não retornos. O cadastro de funções permite que operações específicas do dispositivo robótico em uso seja efetuada e outras estruturas presentes em outras linguagens de programação sejam realizadas. As funções cadastradas e suas formas de operação podem ser visualizadas diretamente no ambiente de programação.
